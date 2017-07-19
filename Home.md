@@ -2,8 +2,8 @@ Welcome to the Multi-touch-Attribution wiki!
 
 **Reference links:**
 
-https://rstudio.github.io/shinydashboard/appearance.html#icons
-https://gallery.shinyapps.io/095-plot-interaction-advanced/
-https://shiny.rstudio.com/gallery/date-and-date-range.html
-http://shiny.rstudio.com/gallery/date-selector.html
-http://fontawesome.io/icons/
+1. https://rstudio.github.io/shinydashboard/appearance.html#icons
+1. https://gallery.shinyapps.io/095-plot-interaction-advanced/
+1. https://shiny.rstudio.com/gallery/date-and-date-range.html
+1. http://shiny.rstudio.com/gallery/date-selector.html
+1. http://fontawesome.io/icons/
