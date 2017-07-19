@@ -7,3 +7,4 @@ Welcome to the Multi-touch-Attribution wiki!
 1. https://shiny.rstudio.com/gallery/date-and-date-range.html
 1. http://shiny.rstudio.com/gallery/date-selector.html
 1. http://fontawesome.io/icons/
+1. https://rstudio.github.io/shinydashboard/structure.html
