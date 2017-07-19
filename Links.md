@@ -4,6 +4,9 @@ Welcome to the Multi-touch-Attribution wiki!
 
 **Shanjiv**
 
+1. http://deanattali.com/blog/building-shiny-apps-tutorial/  - Shiny tutorial
+***
+
 1. https://rstudio.github.io/shinydashboard/appearance.html#icons
 1. https://gallery.shinyapps.io/095-plot-interaction-advanced/
 1. https://shiny.rstudio.com/gallery/date-and-date-range.html
