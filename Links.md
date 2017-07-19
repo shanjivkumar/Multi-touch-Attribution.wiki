@@ -1,10 +1,11 @@
 Welcome to the Multi-touch-Attribution wiki!
 
-*Reference links:*
+# *Reference links:*
 
-**Shanjiv**
+## **Shanjiv**
 
-1. http://deanattali.com/blog/building-shiny-apps-tutorial/  - Shiny tutorial
+1. http://deanattali.com/blog/building-shiny-apps-tutorial/  - **Shiny tutorial**
+1. https://github.com/rstudio/shiny-examples - **Shiny examples**
 ***
 
 1. https://rstudio.github.io/shinydashboard/appearance.html#icons
