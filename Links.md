@@ -17,4 +17,4 @@ Welcome to the Multi-touch-Attribution wiki!
 1. http://shiny.rstudio.com/gallery/date-selector.html
 1. http://fontawesome.io/icons/
 1. https://rstudio.github.io/shinydashboard/structure.html
-1. https://shiny.rstudio.com/articles/datatables.html - _**Creating data tables**_
+1. https://shiny.rstudio.com/articles/datatables.html ,  http://rstudio.github.io/shiny/tutorial/#datatables- _**Creating data tables**_
