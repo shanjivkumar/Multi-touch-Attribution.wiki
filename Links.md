@@ -8,7 +8,7 @@ Welcome to the Multi-touch-Attribution wiki!
 1. https://github.com/rstudio/shiny-examples - **Shiny examples**
 1. https://shiny.rstudio.com/articles/layout-guide.html - **Layout design reference**
 1. https://github.com/rstudio/shinythemes - **Shiny themes list**
-1. https://mgiglia.solutions/shiny/msa8215_1/ , https://mgiglia.solutions/shiny/sales-overview-v1/ - **Global Sales Overview R Version**
+1. https://mgiglia.solutions/shiny/msa8215_1/ , https://mgiglia.solutions/shiny/sales-overview-v1/, https://www.linkedin.com/pulse/simple-dashboard-created-rs-new-shiny-package-matthew-giglia - **Global Sales Overview R Version**
 ***
 
 1. https://rstudio.github.io/shinydashboard/appearance.html#icons
