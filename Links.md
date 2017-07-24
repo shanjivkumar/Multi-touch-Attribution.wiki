@@ -8,7 +8,9 @@ Welcome to the Multi-touch-Attribution wiki!
 1. https://github.com/rstudio/shiny-examples - **Shiny examples**
 1. https://shiny.rstudio.com/articles/layout-guide.html - **Layout design reference**
 1. https://github.com/rstudio/shinythemes - **Shiny themes list**
-1. https://mgiglia.solutions/shiny/msa8215_1/ , https://mgiglia.solutions/shiny/sales-overview-v1/, https://www.linkedin.com/pulse/simple-dashboard-created-rs-new-shiny-package-matthew-giglia - **Global Sales Overview R Version**
+1. https://mgiglia.solutions/shiny/msa8215_1/ , https://mgiglia.solutions/shiny/sales-overview-v1/, https://www.linkedin.com/pulse/simple-dashboard-created-rs-new-shiny-package-matthew-giglia - **Global Sales Overview 
+R Version**
+1. https://stackoverflow.com/questions/31946522/create-grouped-pie-chart-from-user-input-r-shiny - **Pie charts**
 1. https://stackoverflow.com/questions/25340847/control-the-height-in-fluidrow-in-r-shiny , https://stackoverflow.com/questions/44486551/how-to-set-the-sizes-and-specific-layouts-in-shiny - ***Adjusting height of fluidrow***
 ***
 
