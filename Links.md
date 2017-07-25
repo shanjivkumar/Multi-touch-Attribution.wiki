@@ -6,6 +6,7 @@ Welcome to the Multi-touch-Attribution wiki!
 
 1. http://deanattali.com/blog/building-shiny-apps-tutorial/  - **Shiny tutorial**
 1. https://master.bioconductor.org/help/course-materials/2015/CSAMA2015/lab/shiny.html - **important Shiny tutorial**
+1. http://deanattali.com/blog/advanced-shiny-tips/ - **Shiny tips**
 1. https://github.com/rstudio/shiny-examples - **Shiny examples**
 1. https://shiny.rstudio.com/articles/layout-guide.html - **Layout design reference**
 1. https://github.com/rstudio/shinythemes - **Shiny themes list**
