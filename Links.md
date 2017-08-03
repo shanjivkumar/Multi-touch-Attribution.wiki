@@ -25,3 +25,6 @@ R Version**
 1. https://rstudio.github.io/shinydashboard/structure.html
 1. https://shiny.rstudio.com/articles/datatables.html ,  http://rstudio.github.io/shiny/tutorial/#datatables- _**Creating data tables**_
 Jyothi
+
+## **Satheesh**
+1. https://plotly-book.cpsievert.me/scatter-traces.html
