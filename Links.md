@@ -27,4 +27,4 @@ R Version**
 Jyothi
 
 ## **Satheesh**
-1. https://plotly-book.cpsievert.me/scatter-traces.html
+1. https://plotly-book.cpsievert.me/scatter-traces.html - ***How to create Plotly charts***
