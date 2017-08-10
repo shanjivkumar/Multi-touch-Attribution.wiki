@@ -28,3 +28,4 @@ Jyothi
 
 ## **Satheesh**
 1. https://plotly-book.cpsievert.me/scatter-traces.html - ***How to create Plotly charts***
+1. https://images.plot.ly/plotly-documentation/images/r_cheat_sheet.pdf - ***Cheat sheet Plotly charts***
